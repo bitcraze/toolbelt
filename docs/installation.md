@@ -39,8 +39,9 @@ The only installation required is to add an alias to your `.profile` or `.bashrc
 
 For detailed instructions run
 
-        docker run --rm -it bitcraze/toolbelt
-
+```
+docker run --rm -it bitcraze/toolbelt
+```
 
 ## Updating
 
