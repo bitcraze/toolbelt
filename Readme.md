@@ -11,4 +11,6 @@ The `docs` directory contains the source for the documentation. Either browse it
 (fairly good render) or on our [web](https://www.bitcraze.io/documentation/repository/toolbelt/master/).
 
 ## Contribute
-Go to the [contribute page](https://www.bitcraze.io/contribute/) on our website to learn more.
+Before you open a pull request, please read our [General guidelines for code contributions](https://www.bitcraze.io/development/contribute/general-guidelines/).
+
+For other ways to contribute, see the [contribute page](https://www.bitcraze.io/development/contribute/).
